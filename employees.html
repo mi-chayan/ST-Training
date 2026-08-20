@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employees · SnowLearn — Snowtex T&amp;D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+<div class="app">
+
+  <div class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <div class="brand">
+      <a href="dashboard.html" style="display:flex; align-items:center; gap:10px;">
+        <div class="brand-mark"><svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+  <defs>
+    <linearGradient id="threadGrad" x1="0" y1="0" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E3C77E"/>
+      <stop offset="1" stop-color="var(--gold)"/>
+    </linearGradient>
+  </defs>
+  <path d="M4 16.5C4 12 8 13.5 11 11S14 6 18 5.5" stroke="url(#threadGrad)" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.2 3.6"/>
+  <path d="M4 16.5C4 12 8 13.5 11 11S14 6 18 5.5" stroke="url(#threadGrad)" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".55"/>
+  <circle cx="4" cy="16.5" r="2.1" fill="var(--indigo-950)" stroke="url(#threadGrad)" stroke-width="1.3"/>
+  <circle cx="18" cy="5.5" r="1.6" fill="url(#threadGrad)"/>
+</svg></div>
+        <div class="brand-text">SnowLearn<span>Snowtex Group · T&amp;D</span></div>
+      </a>
+    </div>
+
+    <div class="role-tabs" id="roleTabs">
+      <a class="role-tab" href="../employee/dashboard.html"><span class="swatch"></span>Employee</a>
+      <a class="role-tab" href="../trainer/dashboard.html"><span class="swatch"></span>Trainer</a>
+      <a class="role-tab active" href="#"><span class="swatch"></span>HR</a>
+    </div>
+
+    <div class="topbar-right">
+      <div class="search-box">🔍<input type="text" placeholder="Search courses, SOPs, policies…"></div>
+      <button class="icon-btn">🔔<span class="dot"></span></button>
+      <button class="icon-btn">📅</button>
+      <div class="avatar" id="topAvatar">SF</div>
+    </div>
+  </div>
+
+  <div class="body-wrap">
+    <div class="sidebar" id="sidebar">
+    <div class="group-label">Manage</div>
+    <a class="nav-item" href="dashboard.html"><span class="ic">⌂</span>Dashboard</a>
+    <a class="nav-item active" href="employees.html"><span class="ic">☺</span>Employees</a>
+    <a class="nav-item" href="training.html"><span class="ic">▤</span>Training Management</a>
+    <a class="nav-item" href="content.html"><span class="ic">⇧</span>Content Library</a>
+    <div class="group-label">Reports</div>
+    <a class="nav-item" href="reports.html"><span class="ic">▦</span>Analytics & Compliance</a>
+    </div>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main" id="main">
+      <div class="page active">
+  <div class="page-head"><div><div class="eyebrow">Manage</div><h1>Employees</h1><div class="sub">4,812 employees across 4 sites</div></div>
+  <div style="display:flex; gap:10px;"><button class="btn btn-ghost">Import from HRIS</button><button class="btn btn-primary">+ Add employee</button></div></div>
+  <div class="card">
+    <table>
+      <tr><th>Employee</th><th>Department</th><th>Factory</th><th>Mandatory %</th><th>Status</th></tr>
+      <tr><td><span class="avatar-sm">AC</span>Md. Amin Chowdhury</td><td>Production — Line Chief</td><td>Outerwear Ltd.</td><td class="mono">78%</td><td><span class="badge gold">In progress</span></td></tr>
+      <tr><td><span class="avatar-sm">MH</span>Mizanur Haque</td><td>Quality Assurance — Supervisor</td><td>Sportswear Ltd.</td><td class="mono">100%</td><td><span class="badge green">Compliant</span></td></tr>
+      <tr><td><span class="avatar-sm">SF</span>Salma Ferdous</td><td>HR & Admin</td><td>Head Office</td><td class="mono">100%</td><td><span class="badge green">Compliant</span></td></tr>
+      <tr><td><span class="avatar-sm">JK</span>Jamal Khan</td><td>Maintenance — Line Chief</td><td>Sportswear Ltd.</td><td class="mono">42%</td><td><span class="badge brick">Overdue</span></td></tr>
+      <tr><td><span class="avatar-sm">NA</span>Nusrat Ahmed</td><td>Production — Line Chief</td><td>Outerwear Ltd.</td><td class="mono">65%</td><td><span class="badge gold">In progress</span></td></tr>
+    </table>
+  </div></div>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

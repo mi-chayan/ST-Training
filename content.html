@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Content · SnowLearn — Snowtex T&amp;D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+<div class="app">
+
+  <div class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <div class="brand">
+      <a href="dashboard.html" style="display:flex; align-items:center; gap:10px;">
+        <div class="brand-mark"><svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+  <defs>
+    <linearGradient id="threadGrad" x1="0" y1="0" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E3C77E"/>
+      <stop offset="1" stop-color="var(--gold)"/>
+    </linearGradient>
+  </defs>
+  <path d="M4 16.5C4 12 8 13.5 11 11S14 6 18 5.5" stroke="url(#threadGrad)" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.2 3.6"/>
+  <path d="M4 16.5C4 12 8 13.5 11 11S14 6 18 5.5" stroke="url(#threadGrad)" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".55"/>
+  <circle cx="4" cy="16.5" r="2.1" fill="var(--indigo-950)" stroke="url(#threadGrad)" stroke-width="1.3"/>
+  <circle cx="18" cy="5.5" r="1.6" fill="url(#threadGrad)"/>
+</svg></div>
+        <div class="brand-text">SnowLearn<span>Snowtex Group · T&amp;D</span></div>
+      </a>
+    </div>
+
+    <div class="role-tabs" id="roleTabs">
+      <a class="role-tab" href="../employee/dashboard.html"><span class="swatch"></span>Employee</a>
+      <a class="role-tab active" href="#"><span class="swatch"></span>Trainer</a>
+      <a class="role-tab" href="../hr/dashboard.html"><span class="swatch"></span>HR</a>
+    </div>
+
+    <div class="topbar-right">
+      <div class="search-box">🔍<input type="text" placeholder="Search courses, SOPs, policies…"></div>
+      <button class="icon-btn">🔔<span class="dot"></span></button>
+      <button class="icon-btn">📅</button>
+      <div class="avatar" id="topAvatar">MK</div>
+    </div>
+  </div>
+
+  <div class="body-wrap">
+    <div class="sidebar" id="sidebar">
+    <div class="group-label">Teach</div>
+    <a class="nav-item" href="dashboard.html"><span class="ic">⌂</span>Dashboard</a>
+    <a class="nav-item" href="sessions.html"><span class="ic">▥</span>Sessions & Calendar</a>
+    <a class="nav-item active" href="content.html"><span class="ic">⇧</span>Upload Content</a>
+    <a class="nav-item" href="quiz.html"><span class="ic">?</span>Quiz Builder</a>
+    <div class="group-label">Insight</div>
+    <a class="nav-item" href="analytics.html"><span class="ic">▦</span>Participant Analytics</a>
+    </div>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main" id="main">
+      <div class="page active">
+  <div class="page-head"><div><div class="eyebrow">Content</div><h1>Upload Learning Content</h1><div class="sub">Videos, slides, SOPs and assignments for your courses</div></div></div>
+  <div class="grid grid-2">
+    <div class="card">
+      <h3 style="margin-bottom:12px;">New upload</h3>
+      <div style="border:1.5px dashed var(--line); border-radius:10px; padding:32px; text-align:center; color:var(--slate);">
+        <div style="font-size:26px;">⇧</div>
+        <p style="font-size:13px; margin-top:8px;">Drag files here or click to browse</p>
+        <p style="font-size:11.5px; color:var(--slate-soft);">MP4, PPTX, PDF up to 500MB</p>
+      </div>
+      <div style="margin-top:14px; display:flex; gap:10px;">
+        <select style="flex:1; padding:9px; border-radius:8px; border:1px solid var(--line); font-size:13px;"><option>Assign to: Fire Safety & Evacuation</option><option>Assign to: MSDS Chemical Handling</option></select>
+        <button class="btn btn-primary">Upload</button>
+      </div>
+      <p style="font-size:11px; color:var(--gold-dim); margin-top:10px;">✦ AI can generate a course outline and quiz automatically from this file.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:12px;">Recent uploads</h3>
+      <div class="row-list">
+        <div class="row-item"><div class="row-ic">🎬</div><div class="row-main"><div class="t1">Assembly Point Walkthrough.mp4</div><div class="t2">v2 · uploaded 2 days ago</div></div><span class="badge green">Live</span></div>
+        <div class="row-item"><div class="row-ic">📑</div><div class="row-main"><div class="t1">MSDS Reference Sheet.pdf</div><div class="t2">v1 · uploaded 5 days ago</div></div><span class="badge green">Live</span></div>
+        <div class="row-item"><div class="row-ic">📊</div><div class="row-main"><div class="t1">Line Balancing Slides.pptx</div><div class="t2">v3 · in review</div></div><span class="badge gold">Review</span></div>
+      </div>
+    </div>
+  </div></div>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
